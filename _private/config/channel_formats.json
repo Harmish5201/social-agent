@@ -1,0 +1,47 @@
+{
+  "pinterest": {
+    "enabled_v1": true,
+    "default_size": [1000, 1500],
+    "aspect_ratio": "2:3",
+    "safe_area_px": {"top": 70, "right": 70, "bottom": 80, "left": 70},
+    "footer_height_px": 118,
+    "logo_position": "flexible_with_safe_area",
+    "text_priority": "mobile_readability"
+  },
+  "social_1_1": {
+    "enabled_v1": true,
+    "default_size": [1080, 1080],
+    "aspect_ratio": "1:1",
+    "safe_area_px": {"top": 56, "right": 60, "bottom": 60, "left": 60},
+    "footer_height_px": 104,
+    "logo_position": "flexible_with_safe_area",
+    "text_priority": "mobile_readability"
+  },
+  "social_4_5": {
+    "enabled_v1": true,
+    "default_size": [1080, 1350],
+    "aspect_ratio": "4:5",
+    "safe_area_px": {"top": 64, "right": 64, "bottom": 70, "left": 64},
+    "footer_height_px": 112,
+    "logo_position": "flexible_with_safe_area",
+    "text_priority": "mobile_readability"
+  },
+  "social_16_9": {
+    "enabled_v1": true,
+    "default_size": [1200, 675],
+    "aspect_ratio": "16:9",
+    "safe_area_px": {"top": 34, "right": 48, "bottom": 34, "left": 48},
+    "footer_height_px": 82,
+    "logo_position": "flexible_with_safe_area",
+    "text_priority": "desktop_and_mobile"
+  },
+  "social_9_16": {
+    "enabled_v1": true,
+    "default_size": [1080, 1920],
+    "aspect_ratio": "9:16",
+    "safe_area_px": {"top": 90, "right": 70, "bottom": 100, "left": 70},
+    "footer_height_px": 124,
+    "logo_position": "flexible_with_safe_area",
+    "text_priority": "mobile_readability"
+  }
+}

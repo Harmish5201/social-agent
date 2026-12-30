@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "principle": "Never make a claim stronger than the source supports.",
+  "risk_levels": {
+    "low": "Descriptive or reflective content with no material efficacy/health/science claim.",
+    "medium": "Psychology/model/application content where wording can imply efficacy or objectivity.",
+    "high": "Scientific, therapeutic, health, neuroscience or strong causal/effectiveness claims."
+  },
+  "required_transformations": [
+    {
+      "source_signal": "author personal experience",
+      "output_rule": "Attribute to author or neutralize; never generalize as proven fact."
+    },
+    {
+      "source_signal": "model/theory",
+      "output_rule": "Label as model/approach; do not present as literal mechanism or established fact unless source supports it."
+    },
+    {
+      "source_signal": "weak/contested evidence",
+      "output_rule": "Preserve uncertainty and avoid promotional efficacy language."
+    },
+    {
+      "source_signal": "scientific article",
+      "output_rule": "Separate practical usefulness, author belief and empirical evidence."
+    }
+  ],
+  "source_specific": {
+    "DOC01-003": [
+      "Personifications are mental representations, not actual people.",
+      "One-time restructuring is not guaranteed to have durable effects."
+    ],
+    "DOC01-005": [
+      "Keep outcomes as the author's personal experience, not proven general effect."
+    ],
+    "DOC01-009": [
+      "Do not claim NLP is scientifically proven; retain the distinction between usefulness in experience and scientific evidence."
+    ],
+    "DOC01-010": [
+      "Meta-programs are models/filters; avoid rigid typing or literal hidden-code claims."
+    ],
+    "DOC01-011": [
+      "Avoid presenting learning-style claims as established science."
+    ],
+    "DOC01-013": [
+      "Avoid guaranteed coaching/therapy outcomes."
+    ],
+    "DOC01-024": [
+      "Frame perception as subjective/incomplete; avoid claims of total emotional control."
+    ]
+  }
+}

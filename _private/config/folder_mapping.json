@@ -1,0 +1,29 @@
+{
+  "raw_source_policy": "read_only",
+  "existing_magazine_structure": {
+    "root": "000_Magazin",
+    "issue_pattern": "<NN>_Magazin",
+    "shared_assets": "Bildmaterial",
+    "language_folder_pattern": "<LANG>-MAG-<NN>"
+  },
+  "marketing_os_output_recommendation": {
+    "root": "100_Marketing_OS",
+    "language": "DE",
+    "pattern": "100_Marketing_OS/DE/<content_or_issue_id>/visuals/<channel>/<visual_job_id>/",
+    "metadata": ".../metadata/",
+    "qa": ".../qa/"
+  },
+  "v1_languages": [
+    "DE"
+  ],
+  "future_languages": [
+    "EN",
+    "ES",
+    "FR",
+    "GR",
+    "HIN",
+    "RUS",
+    "ZH"
+  ],
+  "note": "Do not force migration of the existing raw editorial archive structure; map it logically and write derived assets elsewhere."
+}

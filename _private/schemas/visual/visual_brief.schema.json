@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VisualBrief",
+  "type": "object",
+  "required": [
+    "visual_job_id",
+    "channel",
+    "language",
+    "core_message",
+    "headline",
+    "brand_profile"
+  ],
+  "properties": {
+    "visual_job_id": {
+      "type": "string"
+    },
+    "source_content_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "channel": {
+      "type": "string"
+    },
+    "language": {
+      "const": "de"
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "width",
+        "height"
+      ]
+    },
+    "knowledge_atom": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "core_message": {
+      "type": "string"
+    },
+    "headline": {
+      "type": "string"
+    },
+    "supporting_points": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "audience": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "desired_effect": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "content_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_assets": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "must_include": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "must_not_include": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "claim_risk": {
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "unknown"
+      ]
+    },
+    "brand_profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rights_check": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "source": "Promotional_and_Branding_Guideline.pdf (legacy)",
+  "policy": "reference_only_not_authoritative",
+  "decisions": [
+    {
+      "rule": "Logo clear space / no rotation / no effects / no recreation",
+      "decision": "KEEP",
+      "reason": "Matches current production and brand-safety approach."
+    },
+    {
+      "rule": "Orange #F28E00",
+      "decision": "KEEP",
+      "reason": "Confirmed current brand core color."
+    },
+    {
+      "rule": "Dark/gray color",
+      "decision": "REPLACE",
+      "reason": "Use current #232F3F."
+    },
+    {
+      "rule": "Blue palette as primary",
+      "decision": "DOWNGRADE_TO_OPTIONAL",
+      "reason": "Legacy parent brand color; not default for this profile."
+    },
+    {
+      "rule": "Open Sans",
+      "decision": "PROVISIONAL",
+      "reason": "Good working font; final typography not yet formally confirmed."
+    },
+    {
+      "rule": "Do not use artificial human figures",
+      "decision": "REJECT",
+      "reason": "Conflicts with approved AI-visual production strategy."
+    },
+    {
+      "rule": "Do not use visually complex illustrations",
+      "decision": "REJECT_AS_HARD_RULE",
+      "reason": "Complex visuals/infographics can be valuable when information structure requires them."
+    },
+    {
+      "rule": "Line-based icons only",
+      "decision": "SOFTEN",
+      "reason": "Consistent icon style per asset is useful; one exclusive icon style is unnecessary."
+    },
+    {
+      "rule": "Standardized design templates",
+      "decision": "REPLACE",
+      "reason": "Brand consistency should come from tokens and QA, not repetitive templates."
+    },
+    {
+      "rule": "Friendly, motivating, professional, precise tone",
+      "decision": "KEEP_AS_CONTEXT",
+      "reason": "Useful cross-system guidance; copy itself belongs to upstream content agents."
+    },
+    {
+      "rule": "Multilingual QA",
+      "decision": "LATER",
+      "reason": "V1 is German only."
+    }
+  ]
+}

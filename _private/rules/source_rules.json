@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "grounding_required": true,
+  "excluded_sources": [
+    {
+      "label": "Configured excluded source segment",
+      "match_rule": "Any source segment matching EXCLUDED_SOURCE_KEYWORD or marked excluded=true",
+      "action": "EXCLUDE_FROM_CONTENT_PRODUCTION"
+    }
+  ],
+  "personal_voice_rules": [
+    "Never convert another author’s first-person account into the brand sender’s first person.",
+    "Use the brand sender’s first person only when the source or verified personal-facts store supports it."
+  ],
+  "unknown_metadata": "Mark as noch zu verifizieren / noch zu hinterlegen; do not invent.",
+  "traceability": "Every factual or substantive content claim must be traceable to source_refs."
+}

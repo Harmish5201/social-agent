@@ -1,0 +1,29 @@
+{
+  "technical": [
+    "dimensions_match",
+    "safe_area_ok",
+    "no_text_overflow",
+    "font_size_readable",
+    "logo_present_when_required",
+    "logo_not_distorted",
+    "file_decodes",
+    "no_missing_asset_refs"
+  ],
+  "vision_semantic": [
+    "message_understandable",
+    "visual_relevant",
+    "hierarchy_clear",
+    "not_overloaded",
+    "no_generation_artifacts",
+    "no_unwanted_text",
+    "brand_fit",
+    "source_meaning_preserved"
+  ],
+  "decision": [
+    "PASS",
+    "FAIL",
+    "REVISE"
+  ],
+  "max_auto_revisions": 2,
+  "escalate_after_failed_revisions": true
+}

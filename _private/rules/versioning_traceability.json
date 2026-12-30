@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "prompt_pack_version": "1.0",
+  "rule_pack_version": "1.0.0",
+  "golden_dataset_version": "1.0.0",
+  "eval_pack_version": "1.0.0",
+  "recommended_trace_fields": [
+    "job_id",
+    "source_version",
+    "source_refs",
+    "content_core_id",
+    "channel",
+    "model_id",
+    "prompt_module_id",
+    "prompt_version",
+    "rule_pack_version",
+    "golden_dataset_version",
+    "created_at",
+    "qa_results",
+    "human_action",
+    "publish_id"
+  ]
+}

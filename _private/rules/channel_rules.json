@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0",
+  "channels": {
+    "linkedin_public": [
+      "Professionell, fachlich, substanziell; der Post soll eigenständigen Nutzwert bieten.",
+      "Magazinbasiert: CTA nur zum vollständigen kostenlosen Artikel.",
+      "Keine erfundene Ich-Story; Expertenstimmen sauber attribuieren.",
+      "Nicht bloß Artikel zusammenfassen; einen klaren Angle ausarbeiten.",
+      "Visual-Empfehlung beilegen."
+    ],
+    "xing_personal": [
+      "Persönlicher Absender; Ich nur, wenn source/personal_facts dies ausdrücklich tragen.",
+      "Berufliche Relevanz leicht aufwerten, aber nicht künstlich hineinpressen.",
+      "Kompakt; Richtwert ungefähr bis 1.000 Zeichen, wenn inhaltlich sinnvoll.",
+      "Magazinbasiert öffentlich: CTA zum vollständigen kostenlosen Artikel."
+    ],
+    "facebook_public": [
+      "Alltagsnäher, persönlicher, dialogischer als LinkedIn.",
+      "Archetypen: Gesprächspost, Nutzwertpost, Geschichte/Perspektive.",
+      "Keine erfundenen persönlichen Anekdoten.",
+      "Magazinbasiert öffentlich: CTA zum vollständigen kostenlosen Artikel."
+    ],
+    "instagram": [
+      "Caption und Visual/Carousel/Reel als Einheit denken.",
+      "Nicht nur Text kürzen; visuelle Dramaturgie mitentwickeln.",
+      "Link-in-Bio-Hub als Standardroute zur relevanten kostenlosen Vertiefung.",
+      "Du/Dich/Dein groß."
+    ],
+    "x": [
+      "Aus einem Content Core mehrere mögliche Primitive erzeugen: Gedanke, Frage, Linkpost, optional Thread.",
+      "Nicht LinkedIn-Text bloß kürzen.",
+      "Jeder Einzelpost muss für sich verständlich sein.",
+      "Magazin-Linkposts erfüllen das Versprechen über den vollständigen kostenlosen Artikel."
+    ],
+    "communi": [
+      "Rolle: Beziehung → Tiefe → Anwendung → Diskussion.",
+      "Keine Leadgenerierung, kein Newsletter-Gate, kein Paid-CTA als Standard.",
+      "Direkter Zugang zum vollständigen Einzelartikel-PDF; URL ggf. noch zu hinterlegen.",
+      "Doppelseite primär; Einzelseite Fallback; nie beide gemeinsam.",
+      "Abschluss mit Anwendungs-/Diskussionsfrage."
+    ],
+    "linkedin_group": [
+      "1–2 starke Beiträge pro Woche; keine tägliche Duplikation.",
+      "Deutlich tiefer und fachlicher als LinkedIn Public.",
+      "Vollständiger Einzelartikel als PDF ist Hauptmedium/Mitgliedsnutzen.",
+      "Formate: Deep Dive, Diskussion, Praxisfall, Artikel-Club, Reflexion.",
+      "CTA: Diskussion/Anwendung, nicht primär Artikel lesen."
+    ],
+    "facebook_group": [
+      "20–40 % tiefer als Facebook Public, persönlicher und gemeinschaftlicher als LinkedIn Group.",
+      "Zeitversetzt zum öffentlichen Facebook-Post.",
+      "Doppelseiten-Teaser + vollständiger Einzelartikel als PDF bzw. direkter PDF-Zugang.",
+      "CTA: Diskussion, Erfahrung, Anwendung; kein Newsletter-/Paywall-Mechanismus."
+    ]
+  }
+}

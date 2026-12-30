@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0",
+  "brand": "Your Brand",
+  "logo_asset": "assets/brand_logo.png",
+  "logo_rule": "Use the original logo asset; never redraw or generate the logo with an image model.",
+  "claim": "Your Brand Claim",
+  "claim_exact": true,
+  "observed_brand_colors": [
+    "orange",
+    "navy"
+  ],
+  "brand_primary_hex": "noch zu hinterlegen",
+  "brand_secondary_hex": "noch zu hinterlegen",
+  "language": "de-DE",
+  "address_form": "Du/Dich/Dein capitalized",
+  "tone": [
+    "fundiert",
+    "zugänglich",
+    "authentisch",
+    "fair",
+    "praktisch",
+    "nicht marktschreierisch"
+  ],
+  "positioning_pillars": [
+    "Tiefe/Qualität",
+    "Zugang statt Exklusivität",
+    "Praxiserfahrung",
+    "Authentizität/Ehrlichkeit/Fairness",
+    "internationale Vernetzung/Zertifizierung",
+    "Breite"
+  ],
+  "forbidden_style": [
+    "generische KI-Floskeln",
+    "erfundene persönliche Geschichten",
+    "überzogene Wirksamkeitsversprechen",
+    "unnötig dramatische Claims"
+  ]
+}

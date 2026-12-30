@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "channel",
+    "source_id",
+    "content_core_id",
+    "text",
+    "status"
+  ],
+  "properties": {
+    "channel": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "content_core_id": {
+      "type": "string"
+    },
+    "hook": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "cta": {
+      "type": "string"
+    },
+    "cta_rule": {
+      "type": "string"
+    },
+    "link_target": {
+      "type": "string"
+    },
+    "visual_recommendation": {
+      "type": "string"
+    },
+    "rights_check": {
+      "type": "string"
+    },
+    "risk": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

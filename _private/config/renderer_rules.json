@@ -1,0 +1,49 @@
+{
+  "DETERMINISTIC_LAYOUT": {
+    "use_for": [
+      "checklist",
+      "knowledge_card",
+      "quote",
+      "steps",
+      "simple_diagram"
+    ],
+    "ai_image_optional": false
+  },
+  "AI_IMAGE": {
+    "use_for": [
+      "editorial",
+      "metaphor",
+      "scene",
+      "emotional_hero"
+    ],
+    "important_text_in_generation_forbidden": true,
+    "logo_in_generation_forbidden": true
+  },
+  "ASSET_COMPOSE": {
+    "use_for": [
+      "existing_photo",
+      "magazine_image",
+      "speaker_photo",
+      "event_photo"
+    ],
+    "rights_metadata_preserve": true
+  },
+  "INFOGRAPHIC": {
+    "use_for": [
+      "process",
+      "levels",
+      "cycle",
+      "comparison",
+      "relationship_diagram"
+    ],
+    "content_must_be_programmatic": true
+  },
+  "HYBRID": {
+    "use_for": [
+      "ai_background_plus_exact_layout",
+      "photo_plus_infographic",
+      "editorial_plus_knowledge_overlay"
+    ],
+    "preferred_general_path": true
+  }
+}

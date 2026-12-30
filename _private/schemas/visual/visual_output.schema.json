@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VisualOutput",
+  "type": "object",
+  "required": [
+    "visual_id",
+    "visual_job_id",
+    "asset_path",
+    "qa_status",
+    "brand_profile_version"
+  ],
+  "properties": {
+    "visual_id": {
+      "type": "string"
+    },
+    "visual_job_id": {
+      "type": "string"
+    },
+    "asset_path": {
+      "type": "string"
+    },
+    "width": {
+      "type": "integer"
+    },
+    "height": {
+      "type": "integer"
+    },
+    "renderer": {
+      "type": "string"
+    },
+    "source_assets": {
+      "type": "array"
+    },
+    "generation_model": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "generation_prompt_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "layout_version": {
+      "type": "string"
+    },
+    "brand_profile_version": {
+      "type": "string"
+    },
+    "qa_status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "REVISE"
+      ]
+    },
+    "rights_check": {
+      "type": "string"
+    },
+    "approval_status": {
+      "enum": [
+        "pending",
+        "approved",
+        "rejected",
+        "revision_requested"
+      ]
+    }
+  }
+}

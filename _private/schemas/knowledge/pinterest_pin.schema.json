@@ -1,0 +1,270 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/knowledge-pin-v1.schema.json",
+  "title": "Pinterest Knowledge Pin Record",
+  "type": "object",
+  "required": [
+    "pin_id",
+    "source",
+    "knowledge_atom_summary",
+    "search_intent",
+    "archetype",
+    "pin_copy",
+    "destination_match",
+    "board_candidate",
+    "visual_brief",
+    "qa"
+  ],
+  "properties": {
+    "pin_id": {
+      "type": "string",
+      "pattern": "^P[0-9]{2,}$"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "title",
+        "type",
+        "url",
+        "locator"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "locator": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "knowledge_atom_summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "search_intent": {
+      "type": "object",
+      "required": [
+        "query_hypothesis",
+        "evidence_type"
+      ],
+      "properties": {
+        "query_hypothesis": {
+          "type": "string"
+        },
+        "evidence_type": {
+          "type": "string",
+          "enum": [
+            "editorial_hypothesis",
+            "search_data",
+            "user_provided"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "archetype": {
+      "type": "string"
+    },
+    "pin_copy": {
+      "type": "object",
+      "required": [
+        "title",
+        "image_copy",
+        "description",
+        "direct_address_rule"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "image_copy": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "description": {
+          "type": "string"
+        },
+        "direct_address_rule": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "destination_match": {
+      "type": "object",
+      "required": [
+        "url",
+        "status",
+        "reason"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "status": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "board_candidate": {
+      "type": "object",
+      "required": [
+        "name",
+        "evidence_type",
+        "description_source"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "evidence_type": {
+          "type": "string"
+        },
+        "description_source": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "visual_brief": {
+      "type": "object",
+      "required": [
+        "format",
+        "brand",
+        "primary_color",
+        "dark_color",
+        "visual_goal",
+        "image_direction",
+        "image_led_default",
+        "asset_record"
+      ],
+      "properties": {
+        "format": {
+          "type": "object",
+          "required": [
+            "aspect_ratio",
+            "width",
+            "height"
+          ],
+          "properties": {
+            "aspect_ratio": {
+              "const": "2:3"
+            },
+            "width": {
+              "const": 1000
+            },
+            "height": {
+              "const": 1500
+            }
+          },
+          "additionalProperties": true
+        },
+        "brand": {
+          "type": "string"
+        },
+        "primary_color": {
+          "type": "string"
+        },
+        "dark_color": {
+          "type": "string"
+        },
+        "visual_goal": {
+          "type": "string"
+        },
+        "image_direction": {
+          "type": "string"
+        },
+        "image_led_default": {
+          "type": "boolean"
+        },
+        "asset_record": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string"
+            },
+            "asset_type": {
+              "type": "string"
+            },
+            "file": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "subject_fit": {
+              "type": "string"
+            },
+            "provenance": {
+              "type": "string"
+            },
+            "usage_rights_review": {
+              "type": "string"
+            },
+            "visual_fit_review": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "qa": {
+      "type": "object",
+      "required": [
+        "qa_status",
+        "approval_status",
+        "approval_required_before_publish"
+      ],
+      "properties": {
+        "qa_status": {
+          "type": "string"
+        },
+        "editorial_flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "approval_status": {
+          "type": "string"
+        },
+        "approval_required_before_publish": {
+          "const": true
+        },
+        "depth_review_status": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "pilot_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

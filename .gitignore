@@ -1,0 +1,45 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Runtime data, uploads, client PDFs & generated outputs
+_private/assets/*
+!_private/assets/.gitkeep
+_private/custom_uploads/*
+!_private/custom_uploads/.gitkeep
+_private/source_pdfs/*
+!_private/source_pdfs/.gitkeep
+!_private/source_pdfs/extracted_visuals/
+_private/source_pdfs/extracted_visuals/*
+!_private/source_pdfs/extracted_visuals/.gitkeep
+_private/data/batches/*
+!_private/data/batches/.gitkeep
+_private/data/cache/*
+!_private/data/cache/.gitkeep
+_private/data/renders/*
+!_private/data/renders/.gitkeep
+_private/data/*.json
+_private/output/*
+!_private/output/.gitkeep
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# OS & editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

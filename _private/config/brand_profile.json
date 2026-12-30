@@ -1,0 +1,44 @@
+{
+  "profile_id": "brand_de_v1",
+  "status": "current",
+  "language": "de",
+  "logo": {
+    "asset": "assets/brand_logo.png",
+    "claim": "Your Brand Claim",
+    "generative_reconstruction_forbidden": true,
+    "distortion_forbidden": true,
+    "effects_forbidden": true,
+    "clear_space_required": true
+  },
+  "colors": {
+    "core": {
+      "orange": "#F28E00",
+      "dark_gray": "#232F3F"
+    },
+    "legacy_optional": {
+      "dark_blue": "#00589C",
+      "mid_blue": "#CED8EB",
+      "light_blue": "#E8ECF6"
+    },
+    "legacy_not_authoritative": {
+      "old_gray": "#807F84",
+      "old_dark": "#222F3E"
+    }
+  },
+  "typography": {
+    "working_font": "Open Sans",
+    "status": "provisional",
+    "final_brand_font": "noch zu hinterlegen"
+  },
+  "visual_principle": "Konsistente Marke, vielfältige Gestaltung. Keine monotone Template-Fabrik.",
+  "language_scope_v1": [
+    "de"
+  ],
+  "rights_default_existing_assets": "at_publish",
+  "source_precedence": [
+    "current_user_brand_inputs",
+    "current_official_logo",
+    "current_visual_agent_rules",
+    "legacy_branding_guide"
+  ]
+}

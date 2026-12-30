@@ -1,0 +1,22 @@
+{
+  "states": [
+    "BRIEF_RECEIVED",
+    "BRIEF_VALIDATED",
+    "ART_DIRECTION_READY",
+    "ASSETS_RESOLVED",
+    "RENDERING",
+    "TECH_QA",
+    "VISION_QA",
+    "REVISION",
+    "READY_FOR_REVIEW",
+    "APPROVED",
+    "REJECTED",
+    "PUBLISHED",
+    "ARCHIVED"
+  ],
+  "terminal": [
+    "REJECTED",
+    "PUBLISHED",
+    "ARCHIVED"
+  ]
+}

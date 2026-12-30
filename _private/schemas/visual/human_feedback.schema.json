@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HumanVisualFeedback",
+  "type": "object",
+  "required": [
+    "action"
+  ],
+  "properties": {
+    "action": {
+      "enum": [
+        "approve",
+        "change",
+        "reject",
+        "more_like_this"
+      ]
+    },
+    "free_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "parsed_preferences": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "reference_visual_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

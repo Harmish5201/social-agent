@@ -1,0 +1,111 @@
+{
+  "version": "1.0.0",
+  "states": [
+    "INGESTED",
+    "SEGMENTED",
+    "ANALYZED",
+    "IDEAS_CREATED",
+    "CORE_SELECTED",
+    "ADAPTED",
+    "QA_FAILED",
+    "QA_PASSED",
+    "AWAITING_APPROVAL",
+    "APPROVED",
+    "REJECTED",
+    "SCHEDULED",
+    "PUBLISHED",
+    "PERFORMANCE_CAPTURED"
+  ],
+  "transitions": [
+    [
+      "INGESTED",
+      "SEGMENTED",
+      "article_segmenter"
+    ],
+    [
+      "SEGMENTED",
+      "ANALYZED",
+      "source_analyzer"
+    ],
+    [
+      "ANALYZED",
+      "IDEAS_CREATED",
+      "content_miner"
+    ],
+    [
+      "IDEAS_CREATED",
+      "CORE_SELECTED",
+      "selector/user policy"
+    ],
+    [
+      "CORE_SELECTED",
+      "ADAPTED",
+      "channel_adapters"
+    ],
+    [
+      "ADAPTED",
+      "QA_PASSED",
+      "all QA checks pass"
+    ],
+    [
+      "ADAPTED",
+      "QA_FAILED",
+      "any QA check fails"
+    ],
+    [
+      "QA_FAILED",
+      "ADAPTED",
+      "revision_agent max 2 automatic attempts"
+    ],
+    [
+      "QA_PASSED",
+      "AWAITING_APPROVAL",
+      "human review required in V1"
+    ],
+    [
+      "AWAITING_APPROVAL",
+      "APPROVED",
+      "Freigeben"
+    ],
+    [
+      "AWAITING_APPROVAL",
+      "REJECTED",
+      "Verwerfen"
+    ],
+    [
+      "AWAITING_APPROVAL",
+      "ADAPTED",
+      "Ändern"
+    ],
+    [
+      "AWAITING_APPROVAL",
+      "CORE_SELECTED",
+      "Mehr davon creates sibling candidate"
+    ],
+    [
+      "APPROVED",
+      "SCHEDULED",
+      "publisher/scheduler"
+    ],
+    [
+      "SCHEDULED",
+      "PUBLISHED",
+      "publish confirmation"
+    ],
+    [
+      "PUBLISHED",
+      "PERFORMANCE_CAPTURED",
+      "analytics import"
+    ]
+  ],
+  "guards": [
+    "ready_to_publish requires resolved URL when CTA/link is required.",
+    "QA_PASSED requires source grounding, channel QA and claim QA.",
+    "Excluded source segments can never enter IDEAS_CREATED.",
+    "V1 publishing requires explicit human approval."
+  ],
+  "retry_policy": {
+    "automatic_revision_attempts": 2,
+    "after_exhaustion": "route_to_human_with_violations"
+  }
+}

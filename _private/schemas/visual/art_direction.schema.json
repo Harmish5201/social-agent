@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ArtDirection",
+  "type": "object",
+  "required": [
+    "renderer",
+    "visual_family",
+    "layout_strategy",
+    "text_density"
+  ],
+  "properties": {
+    "renderer": {
+      "enum": [
+        "DETERMINISTIC_LAYOUT",
+        "AI_IMAGE",
+        "ASSET_COMPOSE",
+        "INFOGRAPHIC",
+        "HYBRID"
+      ]
+    },
+    "visual_family": {
+      "type": "string"
+    },
+    "layout_strategy": {
+      "type": "string"
+    },
+    "text_density": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "image_generation": {
+      "type": "boolean"
+    },
+    "image_prompt_brief": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "asset_selection": {
+      "type": "array"
+    },
+    "variant_strategy": {
+      "type": "array"
+    },
+    "rationale": {
+      "type": "string"
+    }
+  }
+}

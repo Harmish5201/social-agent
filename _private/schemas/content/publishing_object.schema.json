@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "job_id",
+    "source_id",
+    "content_core_id",
+    "channel",
+    "status"
+  ],
+  "properties": {
+    "job_id": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "content_core_id": {
+      "type": "string"
+    },
+    "channel": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "cta": {
+      "type": "string"
+    },
+    "destination_url": {
+      "type": "string"
+    },
+    "visual_asset": {
+      "type": "string"
+    },
+    "rights_check": {
+      "type": "string"
+    },
+    "qa_status": {
+      "type": "string"
+    },
+    "approval_status": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "trace": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

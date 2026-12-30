@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0",
+  "public_magazine_default": {
+    "channels": [
+      "linkedin_public",
+      "xing_personal",
+      "facebook_public",
+      "instagram",
+      "x"
+    ],
+    "primary_cta": "FULL_ARTICLE_FREE",
+    "forbidden_direct_targets": [
+      "paid_membership",
+      "nlp_club",
+      "premium_platform",
+      "training_purchase",
+      "paywall"
+    ]
+  },
+  "communi": {
+    "primary_goal": "discussion_application",
+    "article_access": "DIRECT_SINGLE_ARTICLE_PDF",
+    "lead_capture": false,
+    "newsletter_cta": false,
+    "paid_cta_default": false
+  },
+  "linkedin_group": {
+    "primary_goal": "deep_dive_discussion",
+    "article_access": "DIRECT_SINGLE_ARTICLE_PDF",
+    "lead_capture": false
+  },
+  "facebook_group": {
+    "primary_goal": "discussion_experience_application",
+    "article_access": "DIRECT_SINGLE_ARTICLE_PDF_OR_DIRECT_PDF_LINK",
+    "lead_capture": false
+  },
+  "missing_urls": "noch zu hinterlegen; do not block content generation, but block ready_to_publish state"
+}

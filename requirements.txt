@@ -1,0 +1,8 @@
+beautifulsoup4
+google-genai
+jsonschema
+Pillow
+pymupdf
+pypdf
+python-dotenv
+requests

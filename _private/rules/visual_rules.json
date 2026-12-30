@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "rights_check": "at_publish",
+  "magazine_visual_candidates": [
+    "Doppelseite",
+    "Einzelseite",
+    "Hauptbild 1",
+    "Hauptbild 2 if present"
+  ],
+  "hard_rules": [
+    "Doppelseite and Einzelseite must never be used together in one post.",
+    "Author portraits are deprioritized unless the person/interview is central.",
+    "Every social post should have at least one visual suggestion unless the medium itself is the main visual (e.g. LinkedIn Group PDF)."
+  ],
+  "channel_notes": {
+    "communi": "Doppelseite preferred as teaser because simple PDF link has no preview; Einzelseite fallback; Hauptbild only if stronger.",
+    "linkedin_group": "The individual article PDF is normally the main medium/visual; extra spread image usually unnecessary.",
+    "facebook_group": "Doppelseite teaser preferred plus complete individual article PDF/direct access.",
+    "instagram": "Caption + visual/carousel/reel designed as one unit."
+  }
+}

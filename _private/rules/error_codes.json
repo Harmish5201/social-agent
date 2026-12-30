@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "errors": {
+    "SRC001": "Unsupported claim / no source support",
+    "SRC002": "Author voice misattributed",
+    "SRC003": "Excluded source used",
+    "CLM001": "Claim stronger than source",
+    "CLM002": "Scientific/health uncertainty removed",
+    "CTA001": "Wrong CTA target",
+    "CTA002": "Required link unresolved at publish time",
+    "VIS001": "Spread and single page combined",
+    "VIS002": "Rights check missing",
+    "CHN001": "Channel tone/role mismatch",
+    "BRD001": "Du/Dich/Dein style violation",
+    "BRD002": "Generic AI phrasing",
+    "SCH001": "Output schema invalid",
+    "PERS001": "Invented personal anecdote"
+  }
+}

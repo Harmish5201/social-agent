@@ -1,0 +1,19 @@
+{
+  "hard": [
+    "Use the official logo asset; never generate or redraw the logo.",
+    "Important typography must be set deterministically after image generation.",
+    "Preserve source-grounded meaning; do not strengthen claims in the visual.",
+    "Respect requested channel dimensions and safe areas.",
+    "Maintain mobile readability.",
+    "Existing third-party assets keep rights_check=at_publish unless separately verified.",
+    "Do not combine assets merely because they exist; relevance outranks reuse.",
+    "No unwanted generated text, pseudo-logos, watermarks or signatures in AI backgrounds."
+  ],
+  "soft": [
+    "Prefer one primary insight per visual.",
+    "Use Orange #F28E00 and Dark Gray #232F3F as recurrent brand anchors, not compulsory full palettes.",
+    "Use visual variety: photography, illustration, typography, infographic, collage and diagram are all allowed.",
+    "Avoid repetitive templates across consecutive pins.",
+    "Choose visual complexity according to the knowledge structure."
+  ]
+}
